@@ -14,6 +14,17 @@ Supports continuous or unlimited attack looping—run attacks in a loop for as l
 > **⚠️ Legal Notice:**  
 > Deauthentication attacks are illegal without explicit permission from the network owner. This tool is intended strictly for educational, research, and authorized penetration testing purposes. Use responsibly and only on networks you own or have written authorization to test. The authors disclaim all liability for misuse.
 
+## Give us a ⭐️ if you find this project helpful!  
+
+If you like this project, please consider giving it a star ⭐️ on GitHub. Your support motivates me to keep improving it!  
+
+<p align="center">
+  <a href="https://buymeacoffee.com/ishanoshada">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+
 ## Required Hardware
 
 To use the ESP32 Deauthentication Tool, you will need:
